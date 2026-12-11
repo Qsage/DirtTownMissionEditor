@@ -1,0 +1,64 @@
+name = "missions_parce"
+# A site made in the game's own "new site" form. Shape it in the editor;
+# the editor writes its rows into this file's recipe.
+
+recipe = [
+  { tool = "site_set", kind = "weather", season = "summer", wetness = 0 },
+  { tool = "task_add", id = "task:0", kind = "level", name = "level pad", x = 29.8511, z = 82.8473, sx = 4, sz = 4, yaw_deg = 0, height = 30, tolerance = 0.15, share = 0.95 },
+  { tool = "task_add", mission = 1, id = "task:1", kind = "level", name = "pad", x = 25.889, z = 96.0295, sx = 4, sz = 4, yaw_deg = 0, height = 30, tolerance = 0.15, share = 0.95 },
+  { tool = "mission_delete", mission = 1, kind = "mission" },
+  { tool = "task_add", id = "task:2", kind = "reach", name = "goal", machine = "dozer", x = 108.826, z = 95.9718, radius = 8 },
+  { tool = "task_add", id = "task:3", kind = "fill", name = "bay", x = 28.6343, z = 112.228, sx = 4, sz = 4, yaw_deg = 0, material = "sand", tonnes = 10 },
+  { tool = "task_add", id = "task:4", kind = "find", name = "loader", machine = "large_loader" },
+  { tool = "task_add", id = "task:5", kind = "rock", name = "boulder", x = 67.3109, z = 96.6161, sx = 6, sz = 6, yaw_deg = 0, half_min = 1, count = 1 },
+  { tool = "task_add", id = "task:6", kind = "clear", name = "lot", x = 82.3146, z = 105.515, sx = 20, sz = 20, yaw_deg = 0, stones = true, half_min = 0.15 },
+  { tool = "task_add", id = "task:7", kind = "stones", name = "yard", x = 53.4931, z = 105.289, sx = 20, sz = 20, yaw_deg = 0, half_min = 0.15 },
+  { tool = "task_add", id = "task:8", kind = "strip", name = "lot", x = 92.296, z = 70.5191, sx = 16, sz = 16, yaw_deg = 0, material = "topsoil", tolerance = 0.05, share = 0.95 },
+  { tool = "task_add", id = "task:9", kind = "island", name = "island", x = 81.3316, z = 48.0317, radius = 14.6961, depth = 0.1 },
+  { tool = "task_add", id = "task:10", kind = "sold", name = "gravel", material = "gravel", tonnes = 10 },
+  { tool = "task_add", id = "task:11", kind = "crush", name = "gravel", material = "gravel", tonnes = 10 },
+  { tool = "task_add", id = "task:12", kind = "blast", name = "rock", material = "rock", count = 1 },
+  { tool = "task_add", id = "task:13", kind = "track", name = "track", length = 200 },
+  { tool = "task_add", id = "task:14", kind = "laps", name = "laps", length = 200, count = 3 },
+  { tool = "task_add", id = "task:15", kind = "drop", name = "cliff drop", height = 30 },
+  { tool = "task_add", id = "task:16", kind = "todo", name = "job" },
+  { tool = "task_add", id = "task:17", kind = "pile", name = "pile of gravel", x = 51.5548, z = 84.603, sx = 20, sz = 20, yaw_deg = 0, material = "gravel", height = 2, to = 10, step = 1, share = 0.75, spoiled = 0.25 },
+  { tool = "task_add", id = "task:18", kind = "blown", name = "pillar", x = 34.9698, z = 57.8818, sx = 8, sz = 8, yaw_deg = 0, material = "rock", height = 30, share = 0.9 },
+  { tool = "task_add", id = "task:19", kind = "gap", name = "gap", machine = "large_loader", x = 15.796, z = 104.972, sx = 12, sz = 12, yaw_deg = 0 },
+  { tool = "task_add", id = "task:20", kind = "drain", name = "swamp", x = 39.5046, z = 113.67, sx = 20, sz = 20, yaw_deg = 0, depth = 0.1, share = 0.9 },
+  { tool = "task_add", id = "task:21", kind = "rescue", name = "area", machine = "dozer", x = 15.8025, z = 60.3079, sx = 30, sz = 30, yaw_deg = 0 },
+  { tool = "task_add", id = "task:22", kind = "cover", name = "beach", x = 24.3925, z = 23.7206, sx = 20, sz = 20, yaw_deg = 0, material = "sand", depth = 0.5, share = 1 },
+  { tool = "task_add", id = "task:23", kind = "scrub", name = "track", x = 80.194, z = 11.3692, sx = 20, sz = 20, yaw_deg = 0, share = 0.95 },
+  { tool = "task_add", mission = 1, id = "task:24", kind = "level", name = "pad", x = 106.375, z = 63.4287, sx = 4, sz = 4, yaw_deg = 0, height = 30, tolerance = 0.15, share = 0.95 },
+  { tool = "mission_set", mission = 1, kind = "mission", title = "ewr", brief = "", done = "" },
+  { tool = "mission_set", kind = "mission", title = "1", brief = "", done = "" },
+  { tool = "task_add", mission = 1, id = "task:25", kind = "level", name = "pad", x = 56.7285, z = 91.0658, sx = 4, sz = 4, yaw_deg = 0, height = 30, tolerance = 0.15, share = 0.95 },
+  { tool = "mission_set", kind = "road", from = [99.8506, 15.8187], to = [113.947, 82.6362], width = 10.3792, window = 20, from_reach = 10, to_reach = 10 },
+]
+
+[site]
+cells = 512
+cell_size = 0.25
+base = 0.0
+layers = [
+  { material = "dirt", thickness = 30, density = 1 },
+]
+
+# The field is the ground's shape and the layers lie beneath it; `base` is only the renderer's initial fill.
+[field]
+spacing = 10
+height = 30
+
+[avatar]
+position = [64.0, 70.0]
+yaw = 0
+
+[[large_loader]]
+x = 56.0
+z = 64.0
+yaw_deg = 90
+
+[dozer]
+x = 72.0
+z = 64.0
+yaw_deg = 270

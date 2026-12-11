@@ -1,0 +1,90 @@
+# ==========================================
+# Dirt Town Mission Editor
+# ==========================================
+
+# .NET build outputs
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+publish/
+
+# Release Builder outputs
+/dist/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+.history/
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# NuGet
+*.nupkg
+*.snupkg
+/packages/
+
+# Test results and coverage
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+*.trx
+
+# Application settings
+settings.toml
+editor_settings.toml
+editor-settings.toml
+
+# Backups and temporary files
+*.bak
+*.bak.*
+*.backup
+*.backup.*
+*.tmp
+*.temp
+*.log
+
+# Local maps and development data
+/maps/
+/samples/local/
+/test-maps/
+/sandbox/
+
+# Archives
+*.zip
+*.7z
+*.rar
+*.sha256
+
+# Compiled binaries
+*.exe
+*.dll
+*.pdb
+*.msi
+*.msix
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.snk

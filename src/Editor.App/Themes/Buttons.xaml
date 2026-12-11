@@ -1,0 +1,189 @@
+
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Base button -->
+
+    <Style x:Key="BaseButtonStyle" TargetType="Button">
+
+        <Setter Property="Background"
+                Value="{DynamicResource ButtonBrush}"/>
+
+        <Setter Property="Foreground"
+                Value="{DynamicResource TextBrush}"/>
+
+        <Setter Property="BorderBrush"
+                Value="{DynamicResource BorderBrush}"/>
+
+        <Setter Property="BorderThickness" Value="1"/>
+        <Setter Property="Padding" Value="14,8"/>
+        <Setter Property="Margin" Value="3"/>
+        <Setter Property="FontSize" Value="13"/>
+        <Setter Property="FontWeight" Value="Medium"/>
+        <Setter Property="Cursor" Value="Hand"/>
+        <Setter Property="MinHeight" Value="34"/>
+        <Setter Property="HorizontalContentAlignment" Value="Center"/>
+        <Setter Property="VerticalContentAlignment" Value="Center"/>
+
+        <Setter Property="Template">
+
+            <Setter.Value>
+
+                <ControlTemplate TargetType="Button">
+
+                    <Border x:Name="ButtonBorder"
+                            Background="{TemplateBinding Background}"
+                            BorderBrush="{TemplateBinding BorderBrush}"
+                            BorderThickness="{TemplateBinding BorderThickness}"
+                            CornerRadius="{DynamicResource MediumRadius}"
+                            Padding="{TemplateBinding Padding}"
+                            SnapsToDevicePixels="True">
+
+                        <ContentPresenter
+                            HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+                            VerticalAlignment="{TemplateBinding VerticalContentAlignment}"
+                            RecognizesAccessKey="True"/>
+
+                    </Border>
+
+                    <ControlTemplate.Triggers>
+
+                        <!-- Hover -->
+
+                        <Trigger Property="IsMouseOver" Value="True">
+
+                            <Setter TargetName="ButtonBorder"
+                                    Property="Background"
+                                    Value="{DynamicResource ButtonHoverBrush}"/>
+
+                            <Setter TargetName="ButtonBorder"
+                                    Property="BorderBrush"
+                                    Value="{DynamicResource BorderHoverBrush}"/>
+
+                        </Trigger>
+
+                        <!-- Pressed -->
+
+                        <Trigger Property="IsPressed" Value="True">
+
+                            <Setter TargetName="ButtonBorder"
+                                    Property="Background"
+                                    Value="{DynamicResource ButtonPressedBrush}"/>
+
+                        </Trigger>
+
+                        <!-- Keyboard focus -->
+
+                        <Trigger Property="IsKeyboardFocused" Value="True">
+
+                            <Setter TargetName="ButtonBorder"
+                                    Property="BorderBrush"
+                                    Value="{DynamicResource AccentBrush}"/>
+
+                        </Trigger>
+
+                        <!-- Disabled -->
+
+                        <Trigger Property="IsEnabled" Value="False">
+
+                            <Setter TargetName="ButtonBorder"
+                                    Property="Opacity"
+                                    Value="0.4"/>
+
+                        </Trigger>
+
+                    </ControlTemplate.Triggers>
+
+                </ControlTemplate>
+
+            </Setter.Value>
+
+        </Setter>
+
+    </Style>
+
+    <!-- Default button style -->
+
+    <Style TargetType="Button"
+           BasedOn="{StaticResource BaseButtonStyle}"/>
+
+    <!-- Accent button -->
+
+    <Style x:Key="AccentButton"
+           TargetType="Button"
+           BasedOn="{StaticResource BaseButtonStyle}">
+
+        <Setter Property="Background"
+                Value="{DynamicResource AccentBrush}"/>
+
+        <Setter Property="Foreground"
+                Value="{DynamicResource AccentTextBrush}"/>
+
+        <Setter Property="BorderThickness" Value="0"/>
+
+        <Setter Property="Template">
+
+            <Setter.Value>
+
+                <ControlTemplate TargetType="Button">
+
+                    <Border x:Name="AccentBorder"
+                            Background="{TemplateBinding Background}"
+                            CornerRadius="{DynamicResource MediumRadius}"
+                            Padding="{TemplateBinding Padding}"
+                            SnapsToDevicePixels="True">
+
+                        <ContentPresenter
+                            HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+                            VerticalAlignment="{TemplateBinding VerticalContentAlignment}"
+                            RecognizesAccessKey="True"/>
+
+                    </Border>
+
+                    <ControlTemplate.Triggers>
+
+                        <Trigger Property="IsMouseOver" Value="True">
+
+                            <Setter TargetName="AccentBorder"
+                                    Property="Background"
+                                    Value="{DynamicResource AccentHoverBrush}"/>
+
+                        </Trigger>
+
+                        <Trigger Property="IsPressed" Value="True">
+
+                            <Setter TargetName="AccentBorder"
+                                    Property="Background"
+                                    Value="{DynamicResource AccentPressedBrush}"/>
+
+                        </Trigger>
+
+                        <Trigger Property="IsKeyboardFocused" Value="True">
+                            <Setter TargetName="AccentBorder"
+                                    Property="BorderBrush"
+                                    Value="{DynamicResource TextBrush}"/>
+                            <Setter TargetName="AccentBorder"
+                                    Property="BorderThickness"
+                                    Value="1"/>
+                        </Trigger>
+
+                        <Trigger Property="IsEnabled" Value="False">
+
+                            <Setter TargetName="AccentBorder"
+                                    Property="Opacity"
+                                    Value="0.4"/>
+
+                        </Trigger>
+
+                    </ControlTemplate.Triggers>
+
+                </ControlTemplate>
+
+            </Setter.Value>
+
+        </Setter>
+
+    </Style>
+
+</ResourceDictionary>

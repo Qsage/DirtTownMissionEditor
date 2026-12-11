@@ -1,0 +1,163 @@
+# Editor material catalog. Density assumed kg/m³; price in USD, basis unspecified.
+# Missing price means unavailable, not zero. Categories are editor-only.
+
+[[material]]
+id = "dirt"
+name = "Dirt"
+name_ru = "Земля"
+category = "Ground"
+density = 1600
+price = 10
+aliases = ["paint_rock"]
+
+[[material]]
+id = "topsoil"
+name = "Topsoil"
+name_ru = "Плодородный грунт"
+category = "Ground"
+density = 1300
+price = 10
+aliases = ["tilled"]
+
+[[material]]
+id = "duff"
+name = "Duff"
+name_ru = "Лесная подстилка"
+category = "Ground"
+density = 1300
+price = 10
+aliases = []
+
+[[material]]
+id = "sand"
+name = "Sand"
+name_ru = "Песок"
+category = "Loose"
+density = 1600
+price = 30
+aliases = []
+
+[[material]]
+id = "clay"
+name = "Clay"
+name_ru = "Глина"
+category = "Ground"
+density = 1600
+price = 10
+aliases = []
+
+[[material]]
+id = "gravel"
+name = "Gravel"
+name_ru = "Гравий"
+category = "Loose"
+density = 1800
+price = 40
+aliases = ["blackjack", "rubble", "timber"]
+
+[[material]]
+id = "rock"
+name = "Rock"
+name_ru = "Скальная порода"
+category = "Rock"
+density = 2700
+price = 50
+aliases = []
+
+[[material]]
+id = "moraine"
+name = "Moraine"
+name_ru = "Морена"
+category = "Ground"
+density = 1800
+price = 10
+aliases = ["chert"]
+
+[[material]]
+id = "roadmix"
+name = "Road Mix"
+name_ru = "Дорожная смесь"
+category = "Processed"
+density = 1900
+price = 40
+aliases = []
+
+[[material]]
+id = "asphalt"
+name = "Asphalt"
+name_ru = "Асфальт"
+category = "Processed"
+density = 2400
+price = 10
+aliases = []
+
+[[material]]
+id = "concrete"
+name = "Concrete"
+name_ru = "Бетон"
+category = "Processed"
+density = 2400
+price = 10
+aliases = ["walk"]
+
+[[material]]
+id = "quartz"
+name = "Quartz"
+name_ru = "Кварц"
+category = "Ore"
+density = 3400
+price = 550
+aliases = ["space_rock"]
+
+[[material]]
+id = "quartz_gravel"
+name = "Quartz Gravel"
+name_ru = "Кварцевый гравий"
+category = "Processed"
+density = 3000
+price = 550
+aliases = ["space_gravel"]
+
+[[material]]
+id = "rusty_ore"
+name = "Iron Ore"
+name_ru = "Железная руда"
+category = "Ore"
+density = 3000
+price = 200
+aliases = ["blue_ore"]
+
+[[material]]
+id = "rusty_ore_2"
+name = "Iron Ore (Variant 2)"
+name_ru = "Железная руда (вторая разновидность)"
+category = "Ore"
+density = 3000
+price = 200
+aliases = ["blue_ore_3"]
+
+[[material]]
+id = "blue_ore_2"
+name = "Azurite"
+name_ru = "Азурит"
+category = "Ore"
+density = 3000
+price = 600
+aliases = []
+
+[[material]]
+id = "ice"
+name = "Ice"
+name_ru = "Лёд"
+category = "Frozen"
+density = 917
+aliases = []
+
+[[material]]
+id = "snow"
+name = "Snow"
+name_ru = "Снег"
+category = "Frozen"
+density = 200
+aliases = []
+

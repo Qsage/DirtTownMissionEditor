@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Dirt Town Mission Editor",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build-editor",
+            "program": "${workspaceFolder}/src/Editor.App/bin/Debug/net10.0-windows/Editor.App.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/src/Editor.App",
+            "stopAtEntry": false,
+            "console": "internalConsole"
+        }
+    ]
+}

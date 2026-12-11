@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Editor.App/Editor.App.csproj" />
+    <Project Path="src/Editor.Core/Editor.Core.csproj" />
+    <Project Path="src/Editor.Map/Editor.Map.csproj" />
+  </Folder>
+</Solution>
